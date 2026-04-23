@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sei la</title>
+</head>
+<body>
+
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #ffffff;
+        }
+
+
+        form {
+            background:#4180ab;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(163, 86, 86, 0.1);
+        }
+
+
+        label {
+            display: block;
+            margin-bottom: 8%;
+        }
+
+
+        input {
+            width: 100%;
+            margin-bottom: 16px;
+            padding: 8px;
+            border: 1px solid
+            #f7f7f7;
+            border-radius: 4px;
+        }
+
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: #c3c9b1;
+            color: white;
+            border: none;
+            border-radius: 8%;
+            cursor: pointer;
+            margin-bottom: 6%;
+            align-items: center;
+        }
+
+
+
+
+        button:hover {
+            background-color: #9c9561;            
+        }
+    </style>
+
+
+<form action="cadastro.php" method="POST">
+    <label for="nome">funcionarios:</label>
+    <input type="text" name="funcionarios" id="funcionarios" required>
+   
+    <label for="email">departamento:</label>
+    <input type="text" name="departamentos" id="departamento" required>
+   
+    <label for="senha">projetos:</label>
+    <input type="password" name="projetos" id="projetos" required>
+   
+    <label for="telefone">clientes:</label>
+    <input type="tel" name="clientes" id="clientes" required>
+   
+    <label for="serie">funcionario_projeto:</label>
+    <input type="text" name="funcionario_projeto" id="funcionario_projeto" required>
+    <button type="submit">vizualizar</button>
+
+
+</form>
+ 
+</body>
+</html>
